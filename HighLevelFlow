@@ -1,0 +1,47 @@
+Reject Sources
+(JSON, CSV, XLSX, Email Exports)
+          │
+          ▼
+Ingestion & Parsing
+(File Loaders, Adapters, Data Validation)
+          │
+          ▼
+Normalization
+(Canonical Reject Model, Field Mapping)
+          │
+          ▼
+Reject Intelligence Engine
+├─ Rule-Based Classification
+├─ Failure Clustering
+├─ Priority Scoring
+│   (Severity + Frequency + Business Impact +
+│    Recurrence + Aging)
+├─ Owner Team Recommendation
+└─ Root Cause Hint Generation
+          │
+          ├──────────────► Ops Dashboards
+          │                 (Insights, Action Queues,
+          │                  Monitoring & Alerts)
+          │
+          ▼
+Output Layer
+├─ Ranked Rejects
+├─ Summary Reports
+├─ Dashboard Data
+└─ BigQuery Schema
+          │
+          ▼
+BigQuery Load Helper
+          │
+          ▼
+BigQuery Analytics Tables
+          │
+          ▼
+Operational Reporting &
+Decision Support
+
+Future Enhancements
+├─ Cloud Run Hosted Scoring Services
+├─ Vertex AI Semantic Clustering
+├─ AI-Generated RCA Summaries
+└─ ServiceNow / Jira / Teams Integration
